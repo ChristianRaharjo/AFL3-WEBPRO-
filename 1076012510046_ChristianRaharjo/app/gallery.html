@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery Page</title>
+
+  <link rel="stylesheet" href="css/index.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Playfair Display"', 'serif'],
+            body: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            cream:    '#F5F4F0',
+            muted:    '#F0EFEB',
+            charcoal: '#1A1A1A',
+            mid:      '#6B6B6B',
+            light:    '#9A9A9A',
+            border:   '#E0DFDB',
+          },
+        },
+      },
+    }
+  </script>
+
+</head>
+
+<body class="gallery">
+
+  <header class="w-full bg-cream border-b border-border sticky top-0 z-50">
+    <div class="w-[90%] max-w-6xl mx-auto flex items-center justify-between py-4 md:py-5">
+      <a href="index.html" class="font-display text-sm font-medium tracking-wide text-charcoal no-underline">
+        Christian Raharjo
+      </a>
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="hobbies.html" class="nav-link">Hobbies</a>
+        <a href="gallery.html" class="nav-link active">Gallery</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <button id="menuBtn" class="md:hidden flex flex-col gap-[5px] p-1" aria-label="Open menu">
+        <span class="block w-5 h-[1.5px] bg-charcoal transition-all duration-300" id="bar1"></span>
+        <span class="block w-5 h-[1.5px] bg-charcoal transition-all duration-300" id="bar2"></span>
+        <span class="block w-5 h-[1.5px] bg-charcoal transition-all duration-300" id="bar3"></span>
+      </button>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden bg-cream border-t border-border">
+      <nav class="w-[90%] mx-auto flex flex-col gap-4 py-5">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="hobbies.html" class="nav-link">Hobbies</a>
+        <a href="gallery.html" class="nav-link active">Gallery</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="w-[90%] max-w-6xl mx-auto pt-14 pb-12 md:pt-20 md:pb-16">
+    <p class="text-[0.6rem] tracking-[0.2em] uppercase text-light mb-4 font-medium">Photo Gallery</p>
+    <h1 class="font-display text-5xl sm:text-6xl md:text-7xl font-normal leading-[1.05] mb-8 text-charcoal">
+      Visual Stories
+    </h1>
+    <p class="text-sm text-mid leading-relaxed max-w-xs">
+      Menangkap momen visual, satu bingkai pada satu waktu. Sebuah koleksi perspektif, cahaya, dan narasi yang diterjemahkan melalui lensa.
+    </p>
+  </section>
+
+    <section class="w-[90%] max-w-6xl mx-auto pb-24">
+    <img
+        src="assets/images/gallery.png"
+        alt="Gallery"
+        class="w-full h-auto block"
+    />
+    </section>
+
+  <footer class="w-full bg-white border-t border-border py-6">
+    <div class="w-[90%] max-w-6xl mx-auto flex justify-end items-center gap-6">
+      <a href="https://linkedin.com" class="foot-link" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.instagram.com/n1_ssyan/" class="foot-link" target="_blank" rel="noopener">Instagram</a>
+      <a href="mailto:craharjo@student.ciputra.ac.id" class="foot-link">Email</a>
+    </div>
+  </footer>
+
+  <script src="js/menu.js"></script>
+</body>
+</html>

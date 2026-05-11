@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Page</title>
+
+  <link rel="stylesheet" href="css/index.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Playfair Display"', 'serif'],
+            body: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            cream:    '#F5F4F0',
+            muted:    '#F0EFEB',
+            charcoal: '#1A1A1A',
+            mid:      '#6B6B6B',
+            light:    '#9A9A9A',
+            border:   '#E0DFDB',
+          },
+        },
+      },
+    }
+  </script>
+
+</head>
+
+<body>
+
+  <header class="w-full bg-cream border-b border-border sticky top-0 z-50">
+    <div class="w-[90%] max-w-6xl mx-auto flex items-center justify-between py-4 md:py-5">
+      <a href="index.html" class="font-display text-sm font-medium tracking-wide text-charcoal no-underline">
+        Christian Raharjo
+      </a>
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="hobbies.html" class="nav-link">Hobbies</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+      <button id="menuBtn" class="md:hidden flex flex-col gap-[5px] p-1" aria-label="Open menu">
+        <span class="block w-5 h-[1.5px] bg-charcoal transition-all duration-300" id="bar1"></span>
+        <span class="block w-5 h-[1.5px] bg-charcoal transition-all duration-300" id="bar2"></span>
+        <span class="block w-5 h-[1.5px] bg-charcoal transition-all duration-300" id="bar3"></span>
+      </button>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden bg-cream border-t border-border">
+      <nav class="w-[90%] mx-auto flex flex-col gap-4 py-5">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="hobbies.html" class="nav-link">Hobbies</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="w-[90%] max-w-6xl mx-auto pt-14 pb-12 md:pt-20 md:pb-16">
+    <p class="text-[0.6rem] tracking-[0.2em] uppercase text-light mb-4 font-medium">Get In Touch</p>
+    <h1 class="font-display text-5xl sm:text-6xl md:text-7xl font-normal leading-[1.05] mb-6 text-charcoal">
+      Let's Talk
+    </h1>
+    <p class="text-sm text-mid leading-relaxed max-w-sm">
+      Punya pertanyaan, kolaborasi, atau sekadar ingin menyapa? Saya selalu terbuka untuk percakapan yang bermakna.
+    </p>
+  </section>
+
+  <section class="w-full bg-white py-16 md:py-24">
+    <div class="w-[90%] max-w-6xl mx-auto">
+
+      <p class="text-[0.6rem] tracking-[0.2em] uppercase text-light mb-10 font-medium">Info Kontak</p>
+
+      <div class="flex flex-col md:flex-row md:justify-between md:items-start gap-12 md:gap-8">
+
+        <div class="flex-1 max-w-sm">
+          <a href="mailto:craharjo@student.ciputra.ac.id" class="contact-link">
+            <span class="text-mid mt-0.5 flex-shrink-0">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+            </span>
+            <div>
+              <p class="text-[0.58rem] tracking-[0.12em] uppercase text-light font-medium mb-0.5">Email</p>
+              <p class="text-sm text-charcoal">craharjo@student.ciputra.ac.id</p>
+            </div>
+          </a>
+
+          <a href="https://linkedin.com" target="_blank" rel="noopener" class="contact-link">
+            <span class="text-mid mt-0.5 flex-shrink-0">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/>
+                <rect x="2" y="9" width="4" height="12"/>
+                <circle cx="4" cy="4" r="2"/>
+              </svg>
+            </span>
+            <div>
+              <p class="text-[0.58rem] tracking-[0.12em] uppercase text-light font-medium mb-0.5">LinkedIn</p>
+              <p class="text-sm text-charcoal">@christianraharjo</p>
+            </div>
+          </a>
+
+          <a href="https://www.instagram.com/n1_ssyan/" target="_blank" rel="noopener" class="contact-link">
+            <span class="text-mid mt-0.5 flex-shrink-0">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </span>
+            <div>
+              <p class="text-[0.58rem] tracking-[0.12em] uppercase text-light font-medium mb-0.5">Instagram</p>
+              <p class="text-sm text-charcoal">@n1_ssyan</p>
+            </div>
+          </a>
+
+          <a href="https://github.com" target="_blank" rel="noopener" class="contact-link">
+            <span class="text-mid mt-0.5 flex-shrink-0">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/>
+              </svg>
+            </span>
+            <div>
+              <p class="text-[0.58rem] tracking-[0.12em] uppercase text-light font-medium mb-0.5">GitHub</p>
+              <p class="text-sm text-charcoal">@christianraharjo</p>
+            </div>
+          </a>
+
+          <div class="pt-8">
+            <p class="text-[0.6rem] tracking-[0.2em] uppercase text-light mb-2 font-medium">Lokasi</p>
+            <p class="text-sm text-mid leading-relaxed">Surabaya, Indonesia</p>
+          </div>
+        </div>
+
+        <div class="flex flex-col items-start gap-3">
+          <a href="https://wa.me/YOUR_NUMBER" target="_blank" rel="noopener" class="block">
+            <img
+              src="assets/images/whatsapp-qrcode.jpeg"
+              alt="QR WhatsApp"
+              class="w-72 h-72  object-contain border border-border p-1"
+            />
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="w-full bg-muted py-16 md:py-20 border-t border-border">
+    <div class="w-[90%] max-w-6xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+        <div>
+          <span class="rule"></span>
+          <p class="text-xs md:text-sm text-mid leading-relaxed max-w-xs">
+            Terbuka untuk kolaborasi, proyek desain, atau sekadar ngobrol tentang ide.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="w-full bg-white border-t border-border py-6">
+    <div class="w-[90%] max-w-6xl mx-auto flex justify-end items-center gap-6">
+      <a href="https://linkedin.com" class="foot-link" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://instagram.com" class="foot-link" target="_blank" rel="noopener">Instagram</a>
+      <a href="mailto:craharjo@student.ciputra.ac.id" class="foot-link">Email</a>
+    </div>
+  </footer>
+
+  <script src="js/menu.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hobbies Page</title>
+
+  <link rel="stylesheet" href="css/index.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Playfair Display"', 'serif'],
+            body: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            cream:    '#F5F4F0',
+            muted:    '#F0EFEB',
+            charcoal: '#1A1A1A',
+            mid:      '#6B6B6B',
+            light:    '#9A9A9A',
+            border:   '#E0DFDB',
+          },
+        },
+      },
+    }
+  </script>
+
+</head>
+
+<body class="hobbies">
+
+  <header class="w-full bg-cream border-b border-border sticky top-0 z-50">
+    <div class="w-[90%] max-w-6xl mx-auto flex items-center justify-between py-4 md:py-5">
+      <a href="index.html" class="font-display text-sm font-medium tracking-wide text-charcoal no-underline">
+        Christian Raharjo
+      </a>
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="hobbies.html" class="nav-link active">Hobbies</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <button id="menuBtn" class="md:hidden flex flex-col gap-[5px] p-1" aria-label="Open menu">
+        <span class="block w-5 h-[1.5px] bg-charcoal transition-all duration-300" id="bar1"></span>
+        <span class="block w-5 h-[1.5px] bg-charcoal transition-all duration-300" id="bar2"></span>
+        <span class="block w-5 h-[1.5px] bg-charcoal transition-all duration-300" id="bar3"></span>
+      </button>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden bg-cream border-t border-border">
+      <nav class="w-[90%] mx-auto flex flex-col gap-4 py-5">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="hobbies.html" class="nav-link active">Hobbies</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="w-[90%] max-w-6xl mx-auto pt-14 pb-10 md:pt-20 md:pb-14">
+    <p class="text-[0.6rem] tracking-[0.2em] uppercase text-light mb-4 font-medium">Personal Interests</p>
+    <h1 class="font-display text-5xl sm:text-6xl md:text-7xl font-normal leading-[1.05] mb-6 text-charcoal">
+      Things I Love
+    </h1>
+    <p class="text-sm text-mid leading-relaxed max-w-md">
+      Pemikiran, eksplorasi, dan catatan kecil tentang desain dan kehidupan. Hobi-hobi ini membentuk perspektif saya dan menjadi sumber inspirasi dalam setiap karya yang saya ciptakan.
+    </p>
+  </section>
+
+  <section class="w-[90%] max-w-6xl mx-auto mb-20 md:mb-28">
+    <div class="bg-charcoal rounded-sm overflow-hidden">
+      <div class="flex flex-col md:flex-row min-h-[420px] md:min-h-[480px]">
+        <div class="w-full md:w-[55%] p-10 md:p-16 flex flex-col justify-end">
+          <div class="mb-6 text-white opacity-80">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <path d="M4 19.5A2.5 2.5 0 016.5 17H20"/>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/>
+            </svg>
+          </div>
+          <p class="text-[0.55rem] tracking-[0.2em] uppercase text-white opacity-50 mb-3 font-medium">Featured Hobby</p>
+          <h2 class="font-display text-4xl md:text-5xl font-normal text-white mb-5 leading-tight">Reading</h2>
+          <p class="text-sm text-white opacity-60 leading-relaxed mb-5 max-w-sm">
+            Menjelajahi dunia dan ide-ide baru melalui halaman buku. Dari fiksi hingga filosofi desain. Membaca membuka jendela ke perspektif yang berbeda dan memperkaya imajinasi saya sebagai seorang desainer.
+          </p>
+          <p class="font-display italic text-white opacity-50 text-sm">"Knowledge seeker"</p>
+        </div>
+  
+        <div class="w-full md:w-[45%] bg-[#2a2a2a] flex items-center justify-center p-10">
+            <div class="w-52 h-52 md:w-80 md:h-80 rounded-full bg-white flex items-center justify-center overflow-hidden">
+              <img
+                src="assets/images/book.png"
+                alt="Book"
+                class="w-full h-full object-cover"
+              />
+            </div>
+          </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="w-[90%] max-w-6xl mx-auto pb-20 md:pb-28">
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-5">
+
+      <div class="hobby-card bg-white border border-border p-8 rounded-sm">
+        <div class="mb-4 text-charcoal">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <path d="M4 19.5A2.5 2.5 0 016.5 17H20"/>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/>
+          </svg>
+        </div>
+        <p class="text-[0.55rem] tracking-[0.18em] uppercase text-light font-medium mb-2">Knowledge Seeker</p>
+        <h3 class="font-display text-2xl font-normal mb-3 text-charcoal">Reading</h3>
+        <p class="text-xs text-mid leading-relaxed">
+          Menjelajahi dunia dan ide-ide baru melalui halaman buku. Dari fiksi hingga filosofi desain.
+        </p>
+      </div>
+
+      <div class="hobby-card bg-white border border-border p-8 rounded-sm">
+        <div class="mb-4 text-charcoal">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <path d="M9 18V5l12-2v13"/>
+            <circle cx="6" cy="18" r="3"/>
+            <circle cx="18" cy="16" r="3"/>
+          </svg>
+        </div>
+        <p class="text-[0.55rem] tracking-[0.18em] uppercase text-light font-medium mb-2">Sound Explorer</p>
+        <h3 class="font-display text-2xl font-normal mb-3 text-charcoal">Music</h3>
+        <p class="text-xs text-mid leading-relaxed">
+          Mendengarkan dan mengeksplorasi berbagai genre musik sebagai sumber inspirasi kreatif.
+        </p>
+      </div>
+
+      <div class="hobby-card bg-white border border-border p-8 rounded-sm">
+        <div class="mb-4 text-charcoal">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M8.5 14s1.5 2 3.5 2 3.5-2 3.5-2"/>
+            <line x1="9" y1="9" x2="9.01" y2="9"/>
+            <line x1="15" y1="9" x2="15.01" y2="9"/>
+          </svg>
+        </div>
+        <p class="text-[0.55rem] tracking-[0.18em] uppercase text-light font-medium mb-2">Creative Expression</p>
+        <h3 class="font-display text-2xl font-normal mb-3 text-charcoal">Visual Arts</h3>
+        <p class="text-xs text-mid leading-relaxed">
+          Bereksperimen dengan berbagai medium visual — dari sketching hingga digital art.
+        </p>
+      </div>
+
+      <div class="hobby-card bg-white border border-border p-8 rounded-sm">
+        <div class="mb-4 text-charcoal">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <polyline points="16 18 22 12 16 6"/>
+            <polyline points="8 6 2 12 8 18"/>
+          </svg>
+        </div>
+        <p class="text-[0.55rem] tracking-[0.18em] uppercase text-light font-medium mb-2">Digital Craftsman</p>
+        <h3 class="font-display text-2xl font-normal mb-3 text-charcoal">Coding</h3>
+        <p class="text-xs text-mid leading-relaxed">
+          Membangun dan bereksperimen dengan teknologi. Coding sebagai bentuk creative problem solving.
+        </p>
+      </div>
+
+      <div class="hobby-card bg-white border border-border p-8 rounded-sm">
+        <div class="mb-4 text-charcoal">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <path d="M18 8h1a4 4 0 010 8h-1"/>
+            <path d="M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z"/>
+            <line x1="6" y1="1" x2="6" y2="4"/>
+            <line x1="10" y1="1" x2="10" y2="4"/>
+            <line x1="14" y1="1" x2="14" y2="4"/>
+          </svg>
+        </div>
+        <p class="text-[0.55rem] tracking-[0.18em] uppercase text-light font-medium mb-2">Caffeine Ritualist</p>
+        <h3 class="font-display text-2xl font-normal mb-3 text-charcoal">Coffee Culture</h3>
+        <p class="text-xs text-mid leading-relaxed">
+          Mengapresiasi proses manual brewing dan kultur kopi sebagai ritual harian yang bermakna.
+        </p>
+      </div>
+
+      <div class="hobby-card bg-white border border-border p-8 rounded-sm">
+        <div class="mb-4 text-charcoal">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <polygon points="3 11 22 2 13 21 11 13 3 11"/>
+          </svg>
+        </div>
+        <p class="text-[0.55rem] tracking-[0.18em] uppercase text-light font-medium mb-2">World Wanderer</p>
+        <h3 class="font-display text-2xl font-normal mb-3 text-charcoal">Traveling</h3>
+        <p class="text-xs text-mid leading-relaxed">
+          Mengeksplorasi tempat baru, kultur berbeda, dan mencari inspirasi dari perjalanan.
+        </p>
+      </div>
+
+      <div class="hobby-card bg-white border border-border p-8 rounded-sm sm:col-span-1">
+        <div class="mb-4 text-charcoal">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <path d="M12 20h9"/>
+            <path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/>
+          </svg>
+        </div>
+        <p class="text-[0.55rem] tracking-[0.18em] uppercase text-light font-medium mb-2">Thought Documenter</p>
+        <h3 class="font-display text-2xl font-normal mb-3 text-charcoal">Writing</h3>
+        <p class="text-xs text-mid leading-relaxed">
+          Menulis pemikiran, refleksi, dan dokumentasi proses kreatif dalam bentuk tulisan.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="w-full bg-white py-20 md:py-28 border-t border-border">
+    <div class="w-[80%] max-w-2xl mx-auto text-center">
+      <span class="rule mx-auto mb-10 block"></span>
+      <blockquote class="font-display text-2xl sm:text-3xl md:text-4xl font-normal text-charcoal leading-snug mb-6">
+        "Hobi bukan pelarian dari kehidupan, tetapi jembatan menuju versi terbaik dari diri kita."
+      </blockquote>
+      <p class="text-[0.6rem] tracking-[0.2em] uppercase text-light font-medium">Personal Philosophy</p>
+    </div>
+  </section>
+
+  <footer class="w-full bg-white border-t border-border py-6">
+    <div class="w-[90%] max-w-6xl mx-auto flex justify-end items-center gap-6">
+      <a href="https://linkedin.com" class="foot-link" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.instagram.com/n1_ssyan/" class="foot-link" target="_blank" rel="noopener">Instagram</a>
+      <a href="mailto:craharjo@student.ciputra.ac.id" class="foot-link">Email</a>
+    </div>
+  </footer>
+
+  <script src="js/menu.js"></script>
+</body>
+</html>
